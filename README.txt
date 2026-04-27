@@ -1,10 +1,10 @@
 MATLAB code for [Dynamic Regional Extremum Intensity Prior with Optimized Fuzzy Entropy Clustering for Enhanced Image Deblurring]
 
-This repository contains the MATLAB implementation of the deblurring method used in our manuscript submitted to **[The Visual Computer]**.
+This repository contains the MATLAB implementation of the deblurring method used in our manuscript submitted to **[Machine Vision and Applications]**.
 ------------------------
 Authors: Xin Li, Bo Zhang, Hongyu Li, Tong Zhou, Jiangwen Tang, Qishi Hu, Haonan Zhang, Bin Xu, Kai Liu
 Affiliation: The School of Mechanical Engineering, Sichuan University.
-Journal: Under review (submitted to [The Visual Computer])  
+Journal: Under review (submitted to [Machine Vision and Applications])  
 Repository: https://github.com/LX-gIT7/image_deblurring  
 ------------------------
 
