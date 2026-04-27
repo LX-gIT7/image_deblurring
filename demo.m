@@ -3,7 +3,7 @@ clear; close all; clc;
 %==========================================================================
 % MATLAB code accompanying the submitted manuscript:
 % "Dynamic Regional Extremum Intensity Prior with Optimized Fuzzy Entropy Clustering for Enhanced Image Deblurring"
-% Submitted to: [The Visual Computer]
+% Submitted to: [Machine Vision and Applications]
 % Current status: Under review
 %
 % For non-blind deblurring, we mainly adopted the method of Pan et al[1].
